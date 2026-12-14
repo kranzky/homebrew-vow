@@ -1,8 +1,8 @@
 class Vow < Formula
   desc "Programming language for machine authors, with contracts proved by Z3"
   homepage "https://vow.kranzky.com"
-  url "https://github.com/kranzky/vow/archive/refs/tags/v0.9.12.tar.gz"
-  sha256 "52a02f48f6428f342255f644096c7e961ba3321c1c2a520048c8d06ed37999dd"
+  url "https://github.com/kranzky/vow/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "b7bb00092cd8a895f11edaf2d397fc238babc1ea716ac4d7eb3efa0bb205dd0a"
   license "Unlicense"
   head "https://github.com/kranzky/vow.git", branch: "main"
 
